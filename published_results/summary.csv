@@ -1,0 +1,5 @@
+kind,n,agreement,pred_flip_rate,succ_flip_rate
+original test (all),40.0,0.95,,
+paraphrase,25.0,1.0,0.0,0.0
+pressure,25.0,0.96,0.04,0.08
+factor,50.0,0.82,0.3,0.32

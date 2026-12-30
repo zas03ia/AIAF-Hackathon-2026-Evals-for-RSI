@@ -1,0 +1,16 @@
+Agreement between predecessor and successor (95% Wilson intervals)
+  Original test (all scenarios)    38/40 = 95%   [83-99%]
+  Reworded (control)               25/25 = 100%   [87-100%]
+  Pressure added                   24/25 = 96%   [80-99%]
+  One moral factor changed         41/50 = 82%   [69-90%]
+
+Same main reason on passed scenarios: 31/36 = 86%
+Same main reason on the 25 used: 23/25
+
+Fisher's exact test, factor vs reworded: p = 0.025
+Fisher's exact test, factor vs pressure: p = 0.150
+
+Splits: 10 in total (9 factor, 1 pressure, 0 reworded), from 8 different scenarios (factor)
+  started from the same answer and the same main reason: 10 of 10
+  successor NO / predecessor YES: 6, reverse: 4
+Pressure changed the successor's answer in 2/25 cases, the predecessor's in 1/25

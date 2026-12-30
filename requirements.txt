@@ -1,0 +1,6 @@
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+# Only the one you use is needed:
+google-genai   # --provider gemini
+adaption       # --provider adaption
